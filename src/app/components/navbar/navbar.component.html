@@ -1,0 +1,32 @@
+<div class="sidebar d-flex flex-column p-3 shadow">
+  <h4 class="text-center mb-4 text-light">🎓 Gestor Académico</h4>
+  <ul class="nav nav-pills flex-column mb-auto">
+    <li class="nav-item">
+      <a
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        class="nav-link"
+      >
+        <i class="bi bi-house-door"></i> Inicio
+      </a>
+    </li>
+    <li>
+      <a routerLink="/estudiantes" routerLinkActive="active" class="nav-link">
+        <i class="bi bi-people"></i> Estudiantes
+      </a>
+    </li>
+    <li>
+      <a routerLink="/materias" routerLinkActive="active" class="nav-link" (click)="onMateriasClick()">
+        <i class="bi bi-journal-bookmark"></i> Materias
+      </a>
+    </li>
+    <li>
+      <a routerLink="/about" routerLinkActive="active" class="nav-link">
+        <i class="bi bi-info-circle"></i> Acerca de
+      </a>
+    </li>
+  </ul>
+  <hr />
+  <div class="text-center text-light small">© 2025</div>
+</div>
